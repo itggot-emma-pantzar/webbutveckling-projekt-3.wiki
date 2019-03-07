@@ -1,0 +1,1 @@
+Idag har jag skissat, detta på papper. Allting har gått väldigt bra, det som har varit jobbigast har varit att hålla koncentrationen och inte köpa något under förstudie processen.
